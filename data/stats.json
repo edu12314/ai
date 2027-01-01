@@ -1,5 +1,5 @@
 {
- "total_pairs": 1508584,
+ "total_pairs": 1511780,
  "files": {
   "dataset": {
    "txt": "data/dataset.txt",
@@ -97,6 +97,13 @@
     "pairs": 5849,
     "txt_mb": 0.45,
     "jsonl_mb": 0.5
+   },
+   {
+    "txt": "data/part-14.txt",
+    "jsonl": "data/part-14.jsonl",
+    "pairs": 3196,
+    "txt_mb": 0.34,
+    "jsonl_mb": 0.37
    }
   ]
  },
@@ -134,12 +141,12 @@
   "فرح وخطوبة": 5791,
   "تحيات": 5757,
   "صحة ومرض": 5098,
+  "مذاكرة ومراجعة": 4568,
   "طلبات مساعدة": 3823,
   "دين ودعاء": 3724,
   "زهق وملل": 2446,
   "أطفال": 2100,
   "أخبار وسياسة": 1824,
-  "مذاكرة ومراجعة": 1372,
   "حياة الجامعة": 1296,
   "شكر واعتذار": 1065,
   "نوم وتعب": 1023,
@@ -626,7 +633,31 @@
   "p13_p13_geo_tectonic": 89,
   "p13_p13_stat_central": 80,
   "p13_p13_stat_prob": 59,
-  "p13_p13_stat_sd": 58
+  "p13_p13_stat_sd": 58,
+  "p14_study_how": 120,
+  "p14_pref_study_how": 330,
+  "p14_memorise": 74,
+  "p14_pref_memorise": 264,
+  "p14_focus": 60,
+  "p14_pref_focus": 198,
+  "p14_plan": 70,
+  "p14_pref_plan": 231,
+  "p14_past_papers": 48,
+  "p14_pref_past_papers": 198,
+  "p14_before_exam": 48,
+  "p14_pref_before_exam": 198,
+  "p14_night_study": 39,
+  "p14_pref_night_study": 165,
+  "p14_notes": 48,
+  "p14_pref_notes": 198,
+  "p14_phone": 48,
+  "p14_pref_phone": 198,
+  "p14_group": 40,
+  "p14_pref_group": 165,
+  "p14_sleep": 48,
+  "p14_pref_sleep": 198,
+  "p14_self_test": 45,
+  "p14_pref_self_test": 165
  },
  "batch_06": {
   "pairs": 879670,
@@ -690,6 +721,32 @@
    "مواد دراسية": 1149,
    "تحفيز ومشاعر": 644,
    "كلام مع الأهل والدكاترة": 396
+  }
+ },
+ "batch_14": {
+  "pairs": 3196,
+  "topics": 12,
+  "prefixes": [
+   "يبني",
+   "يا ابني",
+   "يا عم",
+   "يا صاحبي",
+   "يا محمد",
+   "بص",
+   "طب",
+   "طيب",
+   "لو سمحت",
+   "معلش",
+   "خلاص"
+  ],
+  "prefix_pairs": 2508,
+  "for": "أسئلة المذاكرة بكل صيغها",
+  "unique_questions": 912,
+  "unique_answers": 106,
+  "rejected_duplicate_of_existing": 6,
+  "rejected_internal_duplicates": 0,
+  "per_group": {
+   "مذاكرة ومراجعة": 3196
   }
  }
 }
